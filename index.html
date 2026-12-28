@@ -1042,7 +1042,7 @@ class Component extends DCLogic {
     const ORDER = ['turtle', 'fes', 'mich', 'ktoTw', 'ktoQ', 'ktoDg', 'f1', 'jinju', 'afa', 'tama', 'tedx'];
     const go = (id) => () => this.setState({ open: id, slide: 0, slideT: Date.now() });
     const open = (this.state && this.state.open) || null;
-    const UI = { zh: { close: '關閉', prev: '上一個', chKey: '成效亮點來源', scrollHint: '往下滑看完整頁面', next: '下一個作品', ph: '照片待補・可替換', links: '作品連結' }, ja: { close: '閉じる', prev: '前へ', chKey: '成果ハイライトの施策', scrollHint: 'スクロールして全体を見る', next: '次の作品', ph: '写真は後日追加します', links: '作品リンク' } }[L];
+    const UI = { zh: { close: '關閉', prev: '上一個', chKey: '成效亮點來源', scrollHint: '往下滑看完整頁面', next: '下一個作品', ph: '照片待補・可替換', links: '專案相關內容' }, ja: { close: '閉じる', prev: '前へ', chKey: '成果ハイライトの施策', scrollHint: 'スクロールして全体を見る', next: '次の作品', ph: '写真は後日追加します', links: '関連コンテンツ' } }[L];
     let d = { hasImg: true, noImg: false, hasVideo: false, video: '', poster: '', title: '', meta: '', kicker: '', tags: [], img: '', alt: '', imgBg: '#E9E1D3', stats: [], hasStats: false, note: '', hasNote: false, chips: [], hasChips: false, links: [], hasLinks: false, blocks: [], gallery: [], font: 'inherit', fontUi: L === 'zh' ? "'Huninn', sans-serif" : "'Zen Maru Gothic', sans-serif", prev: () => {}, next: () => {} };
     if (open && WORKS[open]) {
       const w = WORKS[open], t = w[L], i = ORDER.indexOf(open);
